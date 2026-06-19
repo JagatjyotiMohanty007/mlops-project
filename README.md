@@ -1,24 +1,35 @@
 # mlops-project
 MLOps project with model training pipeline
+
 mlops-project/
 │
-├── data/
-│   └── dataset.csv
+├── .github/
+│   └── workflows/
+│       └── ci.yml
 │
-├── src/
-│   ├── train.py
-│   ├── predict.py
-│   └── preprocess.py
+├── data/
+│   ├── raw/
+│   │   └── data.csv
+│   └── processed/
 │
 ├── models/
-│   └── model.pkl
 │
 ├── notebooks/
-│   └── experiment.ipynb
+│   └── experimentation.ipynb
+│
+├── src/
+│   ├── data_ingestion.py
+│   ├── preprocess.py
+│   ├── train.py
+│   ├── evaluate.py
+│   └── predict.py
 │
 ├── mlruns/
 │
+├── dvc.yaml
+├── dvc.lock
+├── params.yaml
 ├── requirements.txt
-├── README.md
 ├── .gitignore
-└── dvc.yaml
+├── README.md
+└── setup.py
