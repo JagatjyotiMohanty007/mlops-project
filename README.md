@@ -160,7 +160,7 @@ Create repository on GitHub
 
 Add remote:
 
-git remote add origin https://github.com/USERNAME/mlops-project.git
+git remote add origin https://github.com/JagatjyotiMohanty007/mlops-project.git
 
 Push:
 
